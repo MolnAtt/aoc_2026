@@ -1,0 +1,8 @@
+C:\Users\MAttila\source\repos\aoc2\aoc2\bin\Debug\aoc2.exe.config
+C:\Users\MAttila\source\repos\aoc2\aoc2\bin\Debug\aoc2.exe
+C:\Users\MAttila\source\repos\aoc2\aoc2\bin\Debug\aoc2.pdb
+C:\Users\MAttila\source\repos\aoc2\aoc2\obj\Debug\aoc2.csproj.AssemblyReference.cache
+C:\Users\MAttila\source\repos\aoc2\aoc2\obj\Debug\aoc2.csproj.CoreCompileInputs.cache
+C:\Users\MAttila\source\repos\aoc2\aoc2\obj\Debug\aoc2.exe
+C:\Users\MAttila\source\repos\aoc2\aoc2\obj\Debug\aoc2.pdb
+C:\Users\MAttila\source\repos\aoc2\aoc2\obj\Debug\aoc2.exe.config

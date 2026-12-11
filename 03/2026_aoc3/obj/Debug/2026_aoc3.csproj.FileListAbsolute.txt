@@ -1,0 +1,8 @@
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\bin\Debug\2026_aoc3.exe.config
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\bin\Debug\2026_aoc3.exe
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\bin\Debug\2026_aoc3.pdb
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\obj\Debug\2026_aoc3.csproj.AssemblyReference.cache
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\obj\Debug\2026_aoc3.csproj.CoreCompileInputs.cache
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\obj\Debug\2026_aoc3.exe
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\obj\Debug\2026_aoc3.pdb
+C:\Users\MAttila\source\repos\2026_aoc3\2026_aoc3\obj\Debug\2026_aoc3.exe.config
